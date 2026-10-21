@@ -82,7 +82,7 @@
 <header>
   <img src="icon.png" alt="Ikon Belajar Ceria">
   <h1>Kebijakan Privasi<br>Belajar Ceria</h1>
-  <p>Berlaku sejak: 16 Juli 2026 &middot; Effective date: July 16, 2026</p>
+  <p>Berlaku sejak: 21 Oktober 2026 &middot; Effective date: October 21, 2026</p>
   <nav class="lang-nav">
     <a href="#id">🇮🇩 Bahasa Indonesia</a>
     <a href="#en">🇬🇧 English</a>
@@ -103,7 +103,7 @@
       <p style="margin-top:10px">
         <span class="badge">Tanpa akun</span>
         <span class="badge">Tanpa data pribadi</span>
-        <span class="badge">Tanpa pelacakan</span>
+        <span class="badge">Tanpa ID iklan</span>
         <span class="badge">Ramah anak</span>
       </p>
     </div>
@@ -113,25 +113,46 @@
       <p>Belajar Ceria <strong>tidak mengumpulkan data pribadi</strong>:</p>
       <ul>
         <li>Tidak memerlukan akun atau login.</li>
-        <li>Tidak meminta nama, email, foto, lokasi, kontak, atau data
-        pribadi lain.</li>
+        <li>Tidak meminta email, foto, lokasi, kontak, atau data pribadi
+        lain.</li>
+        <li><strong>Tidak mengumpulkan ID iklan (Advertising ID)</strong>
+        dan tidak membuat profil iklan.</li>
       </ul>
-      <p>Satu-satunya data teknis yang dikirim dari perangkat adalah
-      <strong>laporan kerusakan (crash)</strong> melalui Google Firebase
-      Crashlytics: berisi informasi teknis perangkat (model, versi OS,
-      jejak error) untuk membantu kami memperbaiki masalah. Laporan ini
-      tidak berisi identitas pengguna. Aplikasi <strong>tidak menggunakan
-      analytics, pelacakan perilaku, ataupun notifikasi push</strong>.</p>
+      <p>Aplikasi mengirim dua jenis data teknis <strong>anonim</strong>
+      melalui layanan Google Firebase:</p>
+      <h3>1. Laporan kerusakan (crash) — Firebase Crashlytics</h3>
+      <p>Informasi teknis perangkat (model, versi sistem operasi, versi
+      aplikasi, jejak error) untuk membantu kami memperbaiki masalah.</p>
+      <h3>2. Statistik pemakaian — Firebase Analytics</h3>
+      <p>Kami hanya mencatat kejadian umum di dalam aplikasi, yaitu: modul
+      yang dibuka (mis. "Huruf"), aktivitas yang selesai, dan pembelian
+      "Buka Versi Lengkap". Firebase juga mencatat informasi teknis standar
+      seperti ID instalasi acak, model perangkat, versi aplikasi, dan
+      perkiraan negara/wilayah. Data ini dipakai untuk memahami fitur mana
+      yang berguna bagi anak dan mengukur efektivitas promosi aplikasi
+      kami.</p>
+      <p style="margin-top:10px">Data tersebut <strong>tidak berisi nama,
+      identitas, ataupun isi aktivitas anak</strong>, tidak dikaitkan dengan
+      orang tertentu, tidak dijual, dan tidak dipakai untuk iklan yang
+      dipersonalisasi (pengumpulan ID iklan dan sinyal personalisasi iklan
+      dimatikan). Aplikasi tidak menggunakan notifikasi push.</p>
       <p class="muted" style="margin-top:8px">Info lebih lanjut:
       <a href="https://firebase.google.com/support/privacy" rel="noopener">Privasi Firebase</a></p>
     </div>
 
     <div class="card">
       <h2>💾 Penyimpanan Lokal</h2>
-      <p>Kemajuan belajar anak (bintang, stiker, aktivitas yang sudah
-      selesai) disimpan <strong>hanya di perangkat Anda</strong>. Data ini
-      tidak pernah meninggalkan perangkat dan akan terhapus jika aplikasi
-      di-uninstall.</p>
+      <p>Data berikut disimpan <strong>hanya di perangkat Anda</strong>
+      dan tidak pernah dikirim ke mana pun:</p>
+      <ul>
+        <li>Kemajuan belajar (bintang, stiker, aktivitas yang sudah
+        selesai).</li>
+        <li>Profil anak: nama panggilan (opsional) dan gambar avatar yang
+        dipilih.</li>
+        <li>Gambar hasil mewarnai yang disimpan.</li>
+        <li>Pengaturan orang tua, mis. batas waktu bermain.</li>
+      </ul>
+      <p>Semua data ini akan terhapus jika aplikasi di-uninstall.</p>
     </div>
 
     <div class="card">
@@ -148,24 +169,31 @@
         <li>Iklan tidak pernah muncul di tengah aktivitas belajar.</li>
       </ul>
       <p class="muted" style="margin-top:8px">Penayangan iklan diproses oleh
-      Google — lihat <a href="https://policies.google.com/privacy" rel="noopener">Kebijakan Privasi Google</a>.</p>
+      Google — lihat <a href="https://policies.google.com/privacy" rel="noopener">Kebijakan Privasi Google</a>.
+      Versi berbayar tidak menampilkan iklan.</p>
     </div>
 
     <div class="card">
       <h2>🛒 Pembelian dalam Aplikasi</h2>
-      <p>Versi gratis menyediakan satu pembelian "Hapus Iklan" yang
-      diproses sepenuhnya oleh Google Play Billing. Kami tidak menerima
-      ataupun menyimpan informasi pembayaran apa pun. Halaman pembelian
-      dilindungi <em>parental gate</em> (soal matematika untuk orang
-      dewasa) agar tidak dapat diakses anak tanpa pendampingan.</p>
+      <p>Versi gratis menyediakan satu pembelian sekali bayar,
+      <strong>"Buka Versi Lengkap"</strong>, yang menghapus iklan sekaligus
+      membuka semua materi. Pembayaran diproses sepenuhnya oleh Google Play
+      Billing; kami tidak menerima ataupun menyimpan informasi pembayaran
+      apa pun. Halaman pembelian dilindungi <em>parental gate</em> (soal
+      matematika untuk orang dewasa) agar tidak dapat diakses anak tanpa
+      pendampingan.</p>
+      <p style="margin-top:8px">Versi berbayar sudah lengkap dan tidak
+      memiliki pembelian dalam aplikasi.</p>
     </div>
 
     <div class="card">
       <h2>🧒 Privasi Anak</h2>
       <p>Aplikasi ini ditujukan untuk anak-anak dan mematuhi Google Play
-      Families Policy. Karena kami tidak mengumpulkan data pribadi dalam
-      bentuk apa pun, tidak ada data anak yang dapat dilihat, diubah, atau
-      dihapus dari sisi kami.</p>
+      Families Policy. Kami tidak mengumpulkan data pribadi anak. Data
+      teknis anonim di atas tidak dapat kami kaitkan dengan anak atau
+      keluarga tertentu. Menghapus (uninstall) aplikasi akan menghapus semua
+      data lokal dan mengatur ulang ID instalasi acak tersebut. Orang tua
+      dapat menghubungi kami kapan saja melalui kontak di bawah.</p>
     </div>
 
     <div class="card">
@@ -191,22 +219,38 @@
     <div class="card">
       <h2>📋 Data We Collect</h2>
       <p>Belajar Ceria <strong>collects no personal data</strong>: no
-      account or login, and it never asks for names, emails, photos,
-      location, or contacts.</p>
-      <p>The only technical data sent from the device is <strong>crash
-      reports</strong> via Google Firebase Crashlytics: technical device
-      information (model, OS version, error traces) that helps us fix
-      problems, with no user identity. The app uses <strong>no analytics,
-      no behavioral tracking, and no push notifications</strong>.</p>
+      account or login, and it never asks for emails, photos, location, or
+      contacts. It <strong>does not collect the Advertising ID</strong> and
+      builds no advertising profile.</p>
+      <p>The app sends two kinds of <strong>anonymous</strong> technical
+      data via Google Firebase:</p>
+      <h3>1. Crash reports — Firebase Crashlytics</h3>
+      <p>Technical device information (model, OS version, app version,
+      error traces) that helps us fix problems.</p>
+      <h3>2. Usage statistics — Firebase Analytics</h3>
+      <p>We only log general in-app events: which module was opened (e.g.
+      "Letters"), completed activities, and the "Unlock Full Version"
+      purchase. Firebase also records standard technical information such
+      as a random installation ID, device model, app version, and
+      approximate country/region. We use this to understand which features
+      help children and to measure the effectiveness of our app's
+      promotion.</p>
+      <p style="margin-top:10px">This data contains <strong>no name,
+      identity, or content of a child's activities</strong>, is not linked
+      to any person, is never sold, and is not used for personalized
+      advertising (Advertising ID collection and ad personalization signals
+      are disabled). The app uses no push notifications.</p>
       <p class="muted" style="margin-top:8px">More information:
       <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase Privacy</a></p>
     </div>
 
     <div class="card">
       <h2>💾 Local Storage</h2>
-      <p>A child's learning progress (stars, stickers, completed
-      activities) is stored <strong>only on your device</strong>, never
-      leaves it, and is deleted when the app is uninstalled.</p>
+      <p>The following is stored <strong>only on your device</strong> and
+      never sent anywhere: learning progress (stars, stickers, completed
+      activities), child profiles (optional nickname and chosen avatar),
+      saved coloring pictures, and parent settings such as the play-time
+      limit. All of it is deleted when the app is uninstalled.</p>
     </div>
 
     <div class="card">
@@ -217,21 +261,28 @@
       <strong>non-personalized</strong> only, banner and interstitial
       formats only (no rewarded ads), and never during learning
       activities. Ad serving is handled by Google — see the
-      <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</p>
+      <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.
+      The paid version shows no ads.</p>
     </div>
 
     <div class="card">
       <h2>🛒 In-App Purchases</h2>
-      <p>A single "Remove Ads" purchase is processed entirely by Google
-      Play Billing; we never receive or store payment information. The
-      purchase page sits behind a parental gate.</p>
+      <p>The free version offers a single one-time purchase,
+      <strong>"Unlock Full Version"</strong>, which removes ads and unlocks
+      all content. Payment is processed entirely by Google Play Billing; we
+      never receive or store payment information. The purchase page sits
+      behind a parental gate. The paid version is already complete and has
+      no in-app purchases.</p>
     </div>
 
     <div class="card">
       <h2>🧒 Children's Privacy</h2>
       <p>This app is directed at children and complies with the Google
-      Play Families Policy. Since we collect no personal data, there is no
-      child data for us to access, modify, or delete.</p>
+      Play Families Policy. We collect no personal data from children. The
+      anonymous technical data above cannot be linked by us to any
+      particular child or family. Uninstalling the app deletes all local
+      data and resets the random installation ID. Parents may contact us at
+      any time using the address below.</p>
     </div>
 
     <div class="card">
